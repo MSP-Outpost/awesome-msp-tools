@@ -2,7 +2,7 @@
 
 > A curated list of software and services for MSPs, sourced from the [MSP Outpost](https://mspoutpost.com/tools) directory.
 
-Every entry links to its listing on MSP Outpost, where you can compare features, pricing notes and alternatives. This list covers 443 tools across 46 categories. Vendor profiles and hardware brands live in the [vendor directory](https://mspoutpost.com/tools/vendors) on the site.
+Every entry links to its listing on MSP Outpost, where you can compare features, pricing notes and alternatives. This list covers 419 tools across 45 categories. Vendor profiles and hardware brands live in the [vendor directory](https://mspoutpost.com/tools/vendors) on the site.
 
 ## Contents
 
@@ -26,7 +26,6 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 - [Email Security](#email-security)
 - [Endpoint Security](#endpoint-security)
 - [Enterprise Resource Planning](#enterprise-resource-planning)
-- [IT Operations Management](#it-operations-management)
 - [IT Service Management](#it-service-management)
 - [IT Training](#it-training)
 - [Identity and Passwords](#identity-and-passwords)
@@ -73,10 +72,7 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 
 ## Accounting
 
-- [AFAS ERP and Finance](https://mspoutpost.com/tools/afas-erp-and-finance): Automate finance and ERP workflows in one business platform.
-- [Aptean SouthWare ERP](https://mspoutpost.com/tools/aptean-southware-erp): Manage distribution and service operations with SouthWare ERP.
 - [AT2Sage](https://mspoutpost.com/tools/at2sage): Transfer Autotask invoices into Sage 50 for posting.
-- [Autonox](https://mspoutpost.com/tools/autonox): Synchronize Autotask customers, products, services, and invoices with Fortnox.
 - [DriveDollar](https://mspoutpost.com/tools/drivedollar): Mileage and travel expense capture linked to Autotask.
 - [Exact Online](https://mspoutpost.com/tools/exact-online): Cloud accounting and business software for SMEs.
 - [Fortnox](https://mspoutpost.com/tools/fortnox): Cloud accounting and business software for Swedish companies.
@@ -91,7 +87,6 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 - [SnelStart accounting software](https://mspoutpost.com/tools/snelstart-accounting-software): Bookkeeping, invoicing, and banking in one business app.
 - [SouthWare by CFS](https://mspoutpost.com/tools/southware-by-cfs): Transfer Autotask customer, contract, quote, and invoice data into SouthWare.
 - [Systemhaus.One](https://mspoutpost.com/tools/systemhaus-one): ERP, finance and service workflows for IT system houses.
-- [TaxJar](https://mspoutpost.com/tools/taxjar): Sales tax automation for calculations, reporting, filing and remittance.
 - [upSync](https://mspoutpost.com/tools/upsync): Send Autotask invoices to Xero with customer mappings.
 - [WisePay and Wise-Sync](https://mspoutpost.com/tools/wise-sync-wise-pay): Autotask invoice synchronization and payment collection.
 - [Xero](https://mspoutpost.com/tools/xero): Cloud accounting software for invoicing and financial management.
@@ -110,7 +105,6 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 - [Cove Data Protection](https://mspoutpost.com/tools/cove-data-protection): Cloud-first backup and disaster recovery managed from a centralized console.
 - [Datto BCDR](https://mspoutpost.com/tools/datto-bcdr): Business continuity and disaster recovery with local and cloud backup copies.
 - [Datto SaaS Protection](https://mspoutpost.com/tools/datto-saas-protection): Automated backup and granular recovery for Microsoft 365 and Google Workspace data.
-- [Enterprotect](https://mspoutpost.com/tools/enterprotect): Microsoft 365 backup for MSPs, with additional protection products on the roadmap.
 - [Keepit](https://mspoutpost.com/tools/keepit): Cloud-to-cloud backup and recovery for SaaS application data.
 - [MSP360](https://mspoutpost.com/tools/msp360): Managed backup software for endpoint, server, cloud and Microsoft 365 data.
 - [NAKIVO Backup & Replication](https://mspoutpost.com/tools/nakivo-backup-replication): Backup, replication, and disaster recovery for virtual, physical, cloud, and SaaS environments.
@@ -125,7 +119,6 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 
 ## CRM and Sales
 
-- [Binox MSP](https://mspoutpost.com/tools/binox-msp): Source MSP sales prospects and move leads into Autotask.
 - [ChannelOnline](https://mspoutpost.com/tools/channelonline): Manage product data, quoting, and orders through a reseller storefront.
 - [Dynamics 365 Sales](https://mspoutpost.com/tools/dynamics-365-sales): Sales CRM for managing customer relationships and revenue.
 - [HubSpot CRM](https://mspoutpost.com/tools/hubspot-crm): CRM for customer records, sales and service teams.
@@ -160,6 +153,8 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 
 ## Coaching and Growth
 
+Compare [MSP coaching and peer groups](https://mspoutpost.com/tools/coaching-and-growth) by meeting cadence, who does the work and how you will measure progress.
+
 - [0gaps](https://mspoutpost.com/tools/coaching-and-growth/0gaps): Find MSP prospects through public-infrastructure risk signals.
 - [ASCII Edge](https://mspoutpost.com/tools/coaching-and-growth/ascii-edge): Two-day conference series for MSP owners and service leaders.
 - [Channel Partners Conference & Expo](https://mspoutpost.com/tools/coaching-and-growth/channel-partners-conference-expo): Conference and expo connecting technology channel professionals, providers, and MSPs.
@@ -189,11 +184,7 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 - [Compliance Manager GRC](https://mspoutpost.com/tools/compliance-manager-grc): Guided compliance and risk workflows for MSPs and their clients.
 - [ConnectSecure](https://mspoutpost.com/tools/connectsecure): Multi-client vulnerability and compliance management for MSP security teams.
 - [ControlMap](https://mspoutpost.com/tools/controlmap): Compliance and GRC platform for MSPs managing client assessments, evidence, risk, and audits.
-- [Drata](https://mspoutpost.com/tools/drata): Compliance automation with continuous control monitoring and evidence collection.
 - [FortMesa Operations Center](https://mspoutpost.com/tools/fortmesa-operations-center): Standardize and track cybersecurity compliance services across clients.
-- [Hyperproof](https://mspoutpost.com/tools/hyperproof): Compliance operations software for coordinating controls, evidence, and audits.
-- [Secureframe](https://mspoutpost.com/tools/secureframe): Security compliance platform for managing controls, evidence, and audit readiness.
-- [Thoropass](https://mspoutpost.com/tools/thoropass): Compliance automation and audit workflows in a shared platform.
 - [Vanta](https://mspoutpost.com/tools/vanta): Trust management platform for security, compliance, and vendor risk.
 
 ## Customer Experience
@@ -205,7 +196,6 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 - [ITSupportPanel](https://mspoutpost.com/tools/invarosoft-it-support-panel): Branded client support portal and apps for MSPs.
 - [LoyaltyLoop](https://mspoutpost.com/tools/loyaltyloop): Automate post-ticket feedback surveys and review requests.
 - [MSPortal.ai](https://mspoutpost.com/tools/msportal-ai): Give clients a shared portal for service, assets, training, and planning.
-- [Sainer AI Receptionist](https://mspoutpost.com/tools/sainer-ai-receptionist): Answer business calls with an AI receptionist around the clock.
 - [Simplesat](https://mspoutpost.com/tools/simplesat): Customer satisfaction surveys and feedback analytics.
 - [SmileBack](https://mspoutpost.com/tools/smileback): Collect MSP customer satisfaction feedback and track NPS.
 - [Wiseserve App](https://mspoutpost.com/tools/wiseserve-app): Let clients raise and manage support tickets from a mobile app.
@@ -298,16 +288,7 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 
 ## Enterprise Resource Planning
 
-- [Exact Globe](https://mspoutpost.com/tools/exact-globe): Business management software for finance and operations.
-- [Microsoft Dynamics 365](https://mspoutpost.com/tools/microsoft-dynamics-365): Cloud business applications for sales, service, finance, and operations.
-- [Microsoft Dynamics 365 Business Central](https://mspoutpost.com/tools/microsoft-dynamics-365-business-central): Business management and ERP for small and midsize organizations.
-- [Microsoft Dynamics GP](https://mspoutpost.com/tools/microsoft-dynamics-gp): On-premises ERP for financial and business management.
-- [Unit4 ERP](https://mspoutpost.com/tools/unit4-erp): Cloud ERP for finance, projects, procurement, and HR.
-- [weclapp ERP](https://mspoutpost.com/tools/weclapp-erp): Manage ERP, CRM, inventory, and commerce workflows.
-
-## IT Operations Management
-
-- [ignio AIOps](https://mspoutpost.com/tools/ignio-aiops): Use AIOps insights and automation for enterprise operations.
+- [weclapp](https://mspoutpost.com/tools/weclapp): Cloud ERP with CRM, project time tracking and billing for IT service providers.
 
 ## IT Service Management
 
@@ -341,7 +322,6 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 
 ## Incident Management
 
-- [Alert Manager](https://mspoutpost.com/tools/alert-manager): Parse incoming alerts and create or update Autotask tickets.
 - [ilert](https://mspoutpost.com/tools/ilert): On-call alerts and incident escalation for Autotask tickets.
 - [OnPage Incident Alert Management](https://mspoutpost.com/tools/onpage-incident-alert-management): Escalate critical service alerts to the right on-call technician.
 
@@ -361,7 +341,6 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 - [Flowgear](https://mspoutpost.com/tools/flowgear): Build integration workflows with an Autotask PSA connector.
 - [Help Desk Migration](https://mspoutpost.com/tools/help-desk-migration): Automated customer-support data migration between platforms.
 - [KaseyaOne](https://mspoutpost.com/tools/kaseyaone): A central portal for Kaseya applications, subscriptions, billing and support.
-- [Make (formerly Integromat) Autotask connector](https://mspoutpost.com/tools/make-formerly-integromat-autotask-connector): Build automated workflows using Autotask API actions.
 - [MSP Assist PSA Sync](https://mspoutpost.com/tools/msp-assist-psa-sync): Synchronize Kaseya VSA tickets and assets with Autotask.
 - [MSP Connect](https://mspoutpost.com/tools/msp-connect): Route Guardian360 security findings into Autotask tickets.
 - [ONEiO Integration-as-a-Service](https://mspoutpost.com/tools/oneio-integration-as-a-service): Managed, no-code connections between Autotask and other systems.
@@ -442,7 +421,6 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 
 - [Accelo](https://mspoutpost.com/tools/accelo): Professional services automation linking sales, projects, time, and billing.
 - [Autotask](https://mspoutpost.com/tools/autotask): PSA for managing MSP tickets, projects, time, contracts, and billing.
-- [CommandIT](https://mspoutpost.com/tools/commandit): PSA and RMM platform for managing MSP client service and operations.
 - [ConnectWise PSA](https://mspoutpost.com/tools/connectwise-psa): PSA platform for MSP ticketing, service delivery, billing and operations.
 - [DeskDay](https://mspoutpost.com/tools/deskday): PSA and ticketing platform for MSP service desks.
 - [Freshservice](https://mspoutpost.com/tools/freshservice): IT service management with incident, asset and workflow tools.
@@ -454,7 +432,6 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 - [ServiceTree Connect](https://mspoutpost.com/tools/servicetree-connect): Ticketing workspace and client portal layered over Autotask.
 - [SuperOps](https://mspoutpost.com/tools/superops): Unified PSA and RMM for client service and device operations.
 - [Syncro](https://mspoutpost.com/tools/syncro): Integrated PSA, RMM and remote access for MSP service operations.
-- [Zoho Desk](https://mspoutpost.com/tools/zoho-desk): Omnichannel help desk with ticket workflows and customer self-service.
 
 ## Print Management
 
@@ -482,7 +459,6 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 - [Narmada](https://mspoutpost.com/tools/narmada): Assessments, roadmaps and client reporting for MSPs.
 - [Optimize for Autotask](https://mspoutpost.com/tools/optimize-for-autotask): Add dashboards, reports, KPIs, and workflows around Autotask data.
 - [Propel Your MSP](https://mspoutpost.com/tools/propel-your-msp): Interactive vCIO and QBR planning for MSP client meetings.
-- [PSA Insights](https://mspoutpost.com/tools/psa-insights): Use AI analysis to find patterns in Autotask service desk tickets.
 - [Resplendent Data](https://mspoutpost.com/tools/resplendent-data): Build dashboards from Autotask and other business data.
 - [ScalePad Lifecycle Manager](https://mspoutpost.com/tools/scalepad-lifecycle-manager): Client success planning and asset lifecycle management for MSPs.
 - [Strategy Overview](https://mspoutpost.com/tools/strategy-overview): Prepare client QBRs, IT assessments, and technology roadmaps.
@@ -558,7 +534,6 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 - [Coro Cybersecurity Platform](https://mspoutpost.com/tools/coro-cybersecurity-platform): Modular cybersecurity platform for endpoint, email, cloud, identity and network protection.
 - [Covalence](https://mspoutpost.com/tools/covalence): Managed detection and response now offered as Field Effect MDR.
 - [D3 XGEN SOAR](https://mspoutpost.com/tools/d3-xgen-soar): Orchestrate security incident response and Autotask ticket workflows.
-- [Deepwatch Managed Security Platform](https://mspoutpost.com/tools/deepwatch-managed-security-platform): Managed detection and response platform for continuous security operations.
 - [eSentire MDR](https://mspoutpost.com/tools/esentire-mdr): Managed detection and response with round-the-clock security operations.
 - [Expel MDR](https://mspoutpost.com/tools/expel-mdr): Managed detection and response across endpoint, cloud, identity, and SaaS.
 - [Guardian360](https://mspoutpost.com/tools/guardian360-lighthouse): Monitor vulnerabilities and security risks across networks and web applications.
@@ -620,7 +595,6 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 
 ## Workflow and Project Management
 
-- [Dynamics 365 Project Operations](https://mspoutpost.com/tools/dynamics-365-project-operations): Project operations for service organizations.
 - [memtime](https://mspoutpost.com/tools/memtime): Automatic activity tracking to prepare accurate time entries.
 - [Moovila Perfect Project](https://mspoutpost.com/tools/moovila-perfect-project): Monitor project risk and automate timelines across Autotask projects.
 - [MSPbots](https://mspoutpost.com/tools/mspbots): AI ticket automation and business intelligence for MSPs.

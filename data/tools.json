@@ -90,28 +90,10 @@
     "description": "Turn support calls into searchable notes and PSA records."
   },
   {
-    "name": "AFAS ERP and Finance",
-    "category": "Accounting",
-    "url": "https://mspoutpost.com/tools/afas-erp-and-finance",
-    "description": "Automate finance and ERP workflows in one business platform"
-  },
-  {
-    "name": "Aptean SouthWare ERP",
-    "category": "Accounting",
-    "url": "https://mspoutpost.com/tools/aptean-southware-erp",
-    "description": "Manage distribution and service operations with SouthWare ERP."
-  },
-  {
     "name": "AT2Sage",
     "category": "Accounting",
     "url": "https://mspoutpost.com/tools/at2sage",
     "description": "Transfer Autotask invoices into Sage 50 for posting."
-  },
-  {
-    "name": "Autonox",
-    "category": "Accounting",
-    "url": "https://mspoutpost.com/tools/autonox",
-    "description": "Synchronize Autotask customers, products, services, and invoices with Fortnox"
   },
   {
     "name": "DriveDollar",
@@ -198,12 +180,6 @@
     "description": "ERP, finance and service workflows for IT system houses"
   },
   {
-    "name": "TaxJar",
-    "category": "Accounting",
-    "url": "https://mspoutpost.com/tools/taxjar",
-    "description": "Sales tax automation for calculations, reporting, filing and remittance."
-  },
-  {
     "name": "upSync",
     "category": "Accounting",
     "url": "https://mspoutpost.com/tools/upsync",
@@ -276,12 +252,6 @@
     "description": "Automated backup and granular recovery for Microsoft 365 and Google Workspace data."
   },
   {
-    "name": "Enterprotect",
-    "category": "Backup and Recovery",
-    "url": "https://mspoutpost.com/tools/enterprotect",
-    "description": "Microsoft 365 backup for MSPs, with additional protection products on the roadmap."
-  },
-  {
     "name": "Keepit",
     "category": "Backup and Recovery",
     "url": "https://mspoutpost.com/tools/keepit",
@@ -328,12 +298,6 @@
     "category": "Browser Security",
     "url": "https://mspoutpost.com/tools/atakama-browser-security-platform",
     "description": "Manage browser security policies across MSP client environments."
-  },
-  {
-    "name": "Binox MSP",
-    "category": "CRM and Sales",
-    "url": "https://mspoutpost.com/tools/binox-msp",
-    "description": "Source MSP sales prospects and move leads into Autotask"
   },
   {
     "name": "ChannelOnline",
@@ -642,34 +606,10 @@
     "description": "Compliance and GRC platform for MSPs managing client assessments, evidence, risk, and audits."
   },
   {
-    "name": "Drata",
-    "category": "Compliance",
-    "url": "https://mspoutpost.com/tools/drata",
-    "description": "Compliance automation with continuous control monitoring and evidence collection."
-  },
-  {
     "name": "FortMesa Operations Center",
     "category": "Compliance",
     "url": "https://mspoutpost.com/tools/fortmesa-operations-center",
     "description": "Standardize and track cybersecurity compliance services across clients"
-  },
-  {
-    "name": "Hyperproof",
-    "category": "Compliance",
-    "url": "https://mspoutpost.com/tools/hyperproof",
-    "description": "Compliance operations software for coordinating controls, evidence, and audits."
-  },
-  {
-    "name": "Secureframe",
-    "category": "Compliance",
-    "url": "https://mspoutpost.com/tools/secureframe",
-    "description": "Security compliance platform for managing controls, evidence, and audit readiness."
-  },
-  {
-    "name": "Thoropass",
-    "category": "Compliance",
-    "url": "https://mspoutpost.com/tools/thoropass",
-    "description": "Compliance automation and audit workflows in a shared platform."
   },
   {
     "name": "Vanta",
@@ -718,12 +658,6 @@
     "category": "Customer Experience",
     "url": "https://mspoutpost.com/tools/msportal-ai",
     "description": "Give clients a shared portal for service, assets, training, and planning."
-  },
-  {
-    "name": "Sainer AI Receptionist",
-    "category": "Customer Experience",
-    "url": "https://mspoutpost.com/tools/sainer-ai-receptionist",
-    "description": "Answer business calls with an AI receptionist around the clock."
   },
   {
     "name": "Simplesat",
@@ -1116,46 +1050,10 @@
     "description": "Manage endpoint and managed security services through Elements Cloud."
   },
   {
-    "name": "Exact Globe",
+    "name": "weclapp",
     "category": "Enterprise Resource Planning",
-    "url": "https://mspoutpost.com/tools/exact-globe",
-    "description": "Business management software for finance and operations"
-  },
-  {
-    "name": "Microsoft Dynamics 365",
-    "category": "Enterprise Resource Planning",
-    "url": "https://mspoutpost.com/tools/microsoft-dynamics-365",
-    "description": "Cloud business applications for sales, service, finance, and operations"
-  },
-  {
-    "name": "Microsoft Dynamics 365 Business Central",
-    "category": "Enterprise Resource Planning",
-    "url": "https://mspoutpost.com/tools/microsoft-dynamics-365-business-central",
-    "description": "Business management and ERP for small and midsize organizations"
-  },
-  {
-    "name": "Microsoft Dynamics GP",
-    "category": "Enterprise Resource Planning",
-    "url": "https://mspoutpost.com/tools/microsoft-dynamics-gp",
-    "description": "On-premises ERP for financial and business management"
-  },
-  {
-    "name": "Unit4 ERP",
-    "category": "Enterprise Resource Planning",
-    "url": "https://mspoutpost.com/tools/unit4-erp",
-    "description": "Cloud ERP for finance, projects, procurement, and HR"
-  },
-  {
-    "name": "weclapp ERP",
-    "category": "Enterprise Resource Planning",
-    "url": "https://mspoutpost.com/tools/weclapp-erp",
-    "description": "Manage ERP, CRM, inventory, and commerce workflows"
-  },
-  {
-    "name": "ignio AIOps",
-    "category": "IT Operations Management",
-    "url": "https://mspoutpost.com/tools/ignio-aiops",
-    "description": "Use AIOps insights and automation for enterprise operations"
+    "url": "https://mspoutpost.com/tools/weclapp",
+    "description": "Cloud ERP with CRM, project time tracking and billing for IT service providers."
   },
   {
     "name": "Jira Service Management",
@@ -1284,12 +1182,6 @@
     "description": "Identity checks and protected data exchange for support workflows"
   },
   {
-    "name": "Alert Manager",
-    "category": "Incident Management",
-    "url": "https://mspoutpost.com/tools/alert-manager",
-    "description": "Parse incoming alerts and create or update Autotask tickets"
-  },
-  {
     "name": "ilert",
     "category": "Incident Management",
     "url": "https://mspoutpost.com/tools/ilert",
@@ -1384,12 +1276,6 @@
     "category": "Integration Platforms",
     "url": "https://mspoutpost.com/tools/kaseyaone",
     "description": "A central portal for Kaseya applications, subscriptions, billing and support."
-  },
-  {
-    "name": "Make (formerly Integromat) Autotask connector",
-    "category": "Integration Platforms",
-    "url": "https://mspoutpost.com/tools/make-formerly-integromat-autotask-connector",
-    "description": "Build automated workflows using Autotask API actions"
   },
   {
     "name": "MSP Assist PSA Sync",
@@ -1764,12 +1650,6 @@
     "description": "PSA for managing MSP tickets, projects, time, contracts, and billing."
   },
   {
-    "name": "CommandIT",
-    "category": "PSA",
-    "url": "https://mspoutpost.com/tools/commandit",
-    "description": "PSA and RMM platform for managing MSP client service and operations."
-  },
-  {
     "name": "ConnectWise PSA",
     "category": "PSA",
     "url": "https://mspoutpost.com/tools/connectwise-psa",
@@ -1834,12 +1714,6 @@
     "category": "PSA",
     "url": "https://mspoutpost.com/tools/syncro",
     "description": "Integrated PSA, RMM and remote access for MSP service operations."
-  },
-  {
-    "name": "Zoho Desk",
-    "category": "PSA",
-    "url": "https://mspoutpost.com/tools/zoho-desk",
-    "description": "Omnichannel help desk with ticket workflows and customer self-service."
   },
   {
     "name": "ezeep",
@@ -1948,12 +1822,6 @@
     "category": "QBR and Client Reporting",
     "url": "https://mspoutpost.com/tools/propel-your-msp",
     "description": "Interactive vCIO and QBR planning for MSP client meetings"
-  },
-  {
-    "name": "PSA Insights",
-    "category": "QBR and Client Reporting",
-    "url": "https://mspoutpost.com/tools/psa-insights",
-    "description": "Use AI analysis to find patterns in Autotask service desk tickets."
   },
   {
     "name": "Resplendent Data",
@@ -2316,12 +2184,6 @@
     "description": "Orchestrate security incident response and Autotask ticket workflows"
   },
   {
-    "name": "Deepwatch Managed Security Platform",
-    "category": "SIEM and SOC",
-    "url": "https://mspoutpost.com/tools/deepwatch-managed-security-platform",
-    "description": "Managed detection and response platform for continuous security operations."
-  },
-  {
     "name": "eSentire MDR",
     "category": "SIEM and SOC",
     "url": "https://mspoutpost.com/tools/esentire-mdr",
@@ -2596,12 +2458,6 @@
     "category": "Vulnerability Management",
     "url": "https://mspoutpost.com/tools/tenable-one",
     "description": "Exposure management for asset visibility and vulnerability prioritization."
-  },
-  {
-    "name": "Dynamics 365 Project Operations",
-    "category": "Workflow and Project Management",
-    "url": "https://mspoutpost.com/tools/dynamics-365-project-operations",
-    "description": "Project operations for service organizations"
   },
   {
     "name": "memtime",
