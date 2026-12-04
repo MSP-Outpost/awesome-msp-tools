@@ -8,6 +8,10 @@ Every entry links to its listing on MSP Outpost, where you can compare features,
 
 - [December 2026 vendor changes](resources/december-2026-vendor-changes.md) covers 3CX legacy mail, BeyondTrust perpetual support and SLES 15 SP4, with a worked client inventory review.
 
+## Inventory examples
+
+- [Windows Server 2016 transition register (CSV)](resources/windows-server-2016-inventory-example.csv). Five fictional servers across three clients, with decisions, approval owners, cutover dates, acceptance evidence and fallback actions.
+
 ## Contents
 
 - [AI Service Desk Assistants](#ai-service-desk-assistants)
