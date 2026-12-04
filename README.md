@@ -521,6 +521,8 @@ Use the [RMM comparison](https://mspoutpost.com/tools/compare/rmm) to check whic
 
 ## Remote Support
 
+[Category guide](https://mspoutpost.com/tools/remote-support) · [Buyer acceptance checklist](resources/remote-support-acceptance.md)
+
 - [AnyDesk](https://mspoutpost.com/tools/anydesk): Remote desktop software for support, maintenance, and unattended access.
 - [BeyondTrust Remote Support](https://mspoutpost.com/tools/beyondtrust-remote-support): Remote support for attended and unattended endpoint sessions.
 - [LogMeIn Rescue](https://mspoutpost.com/tools/logmein-rescue): Remote support sessions for technicians assisting users across desktop and mobile devices.
