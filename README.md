@@ -4,6 +4,10 @@
 
 Every entry links to its listing on MSP Outpost, where you can compare features, pricing notes and alternatives. This list covers 419 tools across 45 categories. Vendor profiles and hardware brands live in the [vendor directory](https://mspoutpost.com/tools/vendors) on the site.
 
+## Vendor Watch digests
+
+- [December 2026 vendor changes](resources/december-2026-vendor-changes.md) covers 3CX legacy mail, BeyondTrust perpetual support and SLES 15 SP4, with a worked client inventory review.
+
 ## Contents
 
 - [AI Service Desk Assistants](#ai-service-desk-assistants)
