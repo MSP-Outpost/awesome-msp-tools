@@ -498,6 +498,8 @@ Compare [MSP coaching and peer groups](https://mspoutpost.com/tools/coaching-and
 
 ## RMM
 
+Use the [RMM comparison](https://mspoutpost.com/tools/compare/rmm) to check which tools bill by technician or endpoint when you have two technicians and a growing fleet.
+
 - [Action1](https://mspoutpost.com/tools/action1): Cloud endpoint management for patching, vulnerability remediation and remote support.
 - [Addigy](https://mspoutpost.com/tools/addigy): Cloud-based management for Apple devices and services.
 - [Atera](https://mspoutpost.com/tools/atera): Remote monitoring and PSA tools for MSP service delivery.
